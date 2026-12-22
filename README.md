@@ -130,26 +130,6 @@ My technical interests include designing AI-powered systems, developing scalable
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=AyushSalvi1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" />
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AyushSalvi1/AyushSalvi1/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-
-</div>
-
----
-
 ## 💡 My Developer Philosophy
 
 > "Great software doesn't just solve problems; it creates possibilities."
