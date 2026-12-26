@@ -31,7 +31,7 @@ My technical interests include designing AI-powered systems, developing scalable
 
 - 🤖 Focused on **AI Engineering and LLM Development**
 - 🧠 Specializing in **RAG, AI Agents, LangChain and LangGraph**
-- 💻 Building applications using **Python, Java and modern web technologies**
+- 💻 Building applications using **Python**
 - ⚙️ Experienced with **APIs, databases and backend development**
 - 🚀 Passionate about developing practical, scalable and intelligent solutions
 - 🎓 Computer Engineering | VIT Pune
